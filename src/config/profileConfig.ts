@@ -6,7 +6,7 @@ export const profileConfig: ProfileConfig = {
 	// 1. public 目录（以 "/" 开头，不优化）："/assets/images/avatar.webp"
 	// 2. src 目录（不以 "/" 开头，自动优化但会增加构建时间，推荐）："assets/images/avatar.webp"
 	// 3. 远程 URL："https://example.com/avatar.jpg"
-	avatar: "https://images.cnblogs.com/cnblogs_com/blogs/860892/galleries/2505127/o_261123015323_1.png",
+	avatar: "https://images.cnblogs.com/cnblogs_com/blogs/860892/galleries/2505127/o_260509065738_miku%20%EF%BC%881%EF%BC%89.jpg",
 
 	// 名字
 	name: "绘里酱",

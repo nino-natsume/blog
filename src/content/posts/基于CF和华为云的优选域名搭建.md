@@ -2,11 +2,19 @@
 published: 2026-11-30
 title: 基于CF的优选域名搭建(其一：使用华为云)
 pinned: false
-description: 基于CF的优选域名搭建，最新方案更新！
+description: 基于CF的优选域名搭建！
 tags: [Markdown, Huawei Cloud]
 category: 教程
+slug: cf-huawei-cloud
 image: ./images/2.jpg
 ---
+### 本栏的其他文章
+[[cf-huawei-cloud]]
+
+[[cf4saas]]
+
+[[cf4simple]]
+
 ### 提前准备
 1. Cloudflare账号 x1
 
