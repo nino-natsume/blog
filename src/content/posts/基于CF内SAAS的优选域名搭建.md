@@ -6,7 +6,7 @@ description: 基于CF的优选域名搭建！
 tags: [Markdown, Cloudflare]
 category: 教程
 slug: cf4saas
-image: https://vps789.com/public/view/144176
+image: https://vps789.com/public/view/144238
 ---
 ### 本栏的其他文章
 [[cf-huawei-cloud]]
